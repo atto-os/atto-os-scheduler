@@ -1,0 +1,8 @@
+[package]
+name = "attos-scheduler"
+version = "0.1.0"
+edition = "2021"
+description = "Atto OS scheduling theory foundation: EDF utilization bound, RMS response-time analysis, admission control"
+license = "Apache-2.0"
+
+[dependencies]
