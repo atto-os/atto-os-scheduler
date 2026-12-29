@@ -6,3 +6,4 @@ description = "Atto OS scheduling theory foundation: EDF utilization bound, RMS 
 license = "Apache-2.0"
 
 [dependencies]
+attos-time = { git = "https://github.com/atto-os/atto-os-time", rev = "121c4da905fc4b2ff8b800009da769d0529e504f" }
